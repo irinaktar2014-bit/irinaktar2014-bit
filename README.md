@@ -16,8 +16,9 @@ honest validation, no data leakage and clear limitations.
 ### ⭐ Featured project
 
 **[Diabetes → CKD: survival analysis and data leakage in prediction models](https://github.com/irinaktar2014-bit/diabetes-ckd-survival)**
-400 patients, 10 years of records. Cox and time-varying survival models, plus a demonstration
-that a random train/test split inflated a model's AUC from **0.71 to 0.93**.
+400 patients, ten yearly records each. Cox and time-varying survival models, plus a demonstration
+that splitting records at random inflated a model's AUC to **0.93**, against about **0.7** when each
+patient's records are kept together.
 [Live Streamlit demo →](https://diabetes-ckd-survival-dmz4umtexygdubbeef4asy.streamlit.app/)
 
 ### 📊 More projects
